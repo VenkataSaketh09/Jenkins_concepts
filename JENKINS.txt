@@ -1,0 +1,55 @@
+jenkins, sonarQube all these are Application softwares.
+
+CI/CD: continuous integration and continuous delivery.
+CI is the term that defines the automation in terms of building and testing.it means integrate the source code and test them.
+CD is the term 
+
+A ci/cd pipline is an automated workflow that involves several changes such as 
+	*code implementation
+	*code compilation
+	*automated testing
+	*code Analysis
+	*code deployment.
+
+Maven: it will build the package for our source code. generally maven is handled by built team.
+The key principle of DevOps is Automation.
+
+Jenkins is the Automation tool used for ci/cd.
+DevOps is not a technology it is a culture.under devops there are many tools for each process.
+we need one tool to automate that process,it should communicate with all the other tools that it the jenkin.it is the brain of the complete devops.
+Jenkins have many plugins more than 1900+these plugins are used to communicate with the services.
+
+*sudo apt update -y
+*sudo -i
+*systemctl status Jenkins
+*cd /var/lib
+*cd ..
+*cd
+*vi Jenkins.sh
+*sh Jenkins.sh
+
+
+sudo apt update
+sudo apt install openjdk-17-jre -y
+curl-fsSL https://pkg.jenkins.io/debian/jenkins.io-2023.key | sudo tee /usr/share/keyrings/jenkins-keyring.asc > /dev/null echo deb [signed-by=/usr/share/keyrings/jenkins-keyring.asc] https://pkg.jenkins.io/debian binary/ | sudo tee
+/etc/apt/sources.list.d/jenkins.list >/dev/null
+sudo apt-get update
+sudo apt-get install Jenkins -y
+sudo systemctl start jenkins
+sudo systemctl status Jenkins
+
+sudo apt update
+sudo apt install openjdk-17-jre -y
+curl-fsSL https://pkg.jenkins.io/debian/jenkins.io-2023.key | sudo tee /usr/share/keyrings/jenkins-keyring.asc > /dev/null echo deb [signed-by=/usr/share/keyrings/jenkins-keyring.asc] https://pkg.jenkins.io/debian binary/ | sudo tee
+/etc/apt/sources.list.d/jenkins.list >/dev/null
+sudo apt-get update
+sudo apt-get install Jenkins
+sudo systemctl start jenkins
+sudo systemctl status Jenkins
+
+
+In the Jenkins architecture there is a JenkinsServer/Master node responsible to create Jobs. And the other called WorkerNodes responsible to Execute the Jobs.
+
+plugin: It is basically a software component that allow communication between two different systems or two different processes/applications.it is like a kind of API.
+
+SCM-Source Code Management.
